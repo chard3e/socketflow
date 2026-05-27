@@ -268,6 +268,4 @@ Eğer `cargo build` sırasında `app.exe` silinemedi hatası alınırsa uygulama
 - Loglar TXT, CSV veya JSON olarak dışa aktarılabilir.
 - Monitor Mode'un gerçek paket yakalama özelliği Npcap'e bağlıdır.
 
-## Grup
 
-Bu proje BLM2006 Soket Programlama dersi kapsamında Grup 19 tarafından geliştirilmiştir.
